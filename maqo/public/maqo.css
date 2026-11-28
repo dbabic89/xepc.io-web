@@ -170,7 +170,8 @@ body .pg .t.il::after{display:none}
 .dl .row{grid-template-columns:44px minmax(0,1fr) auto}
 .dl .row .qr{width:76px;height:76px;padding:0;background:none}
 .dl .row .qr img,.dl .row .store img{display:block}
-.dl .row .store img{height:40px;width:auto}
+/* One badge width so the QR codes of both store rows line up. */
+.dl .row .store img{height:40px;width:135px;object-fit:contain;object-position:left center}
 .dl .btn[aria-disabled]{background:var(--soft)!important;color:var(--mu)!important;pointer-events:none;cursor:default}
 .dl .sub{margin-top:4px}
 .sha{margin-top:18px;font:12px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mu);background:var(--soft);border-radius:10px;padding:10px 12px}

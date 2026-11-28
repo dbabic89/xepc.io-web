@@ -335,12 +335,13 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .dl .row .pi svg{width:22px;height:22px}
 .dl .row b{display:block;font-size:15.5px}
 .dl .row small{color:var(--mu);font-size:13px}
-.dl .act{display:flex;align-items:center;gap:10px;justify-content:flex-end}
+.dl .act{display:flex;align-items:center;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+/* Store rows: QR + store badge + chip, as on the Maqo download rows. */
+.dl .qr img{display:block;width:76px;height:76px;border-radius:8px;background:#fff}
+/* One badge width so the QR codes of both store rows line up. */
+.dl .store img{display:block;height:40px;width:135px;object-fit:contain;object-position:left center}
 
-/* closing tile with store badges, contact */
-.stores{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
-.stores .st{display:flex;align-items:center;gap:10px}
-.stores img{display:block;height:40px;width:auto}
+/* contact */
 .big-mail{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-top:6px;word-break:break-all}
 .big-mail a:hover{text-decoration:underline}
 .ftr{display:flex;justify-content:space-between;gap:10px;padding:10px 26px 20px;font-size:12px;color:var(--mu);flex-wrap:wrap}

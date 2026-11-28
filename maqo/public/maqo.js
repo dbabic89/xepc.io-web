@@ -71,11 +71,12 @@
   }
 
   function markSoon() {
-    showSoonChips(document.querySelector('.dl') || document);
+    // #download, not .dl: illustration spans also carry the .dl class.
+    showSoonChips(document.querySelector('#download') || document);
     // No real file yet: no size to show, no checksums and no publish date.
-    var hide = document.querySelectorAll('.dl .sz, .dl .sha');
+    var hide = document.querySelectorAll('#download .sz, #download .sha');
     for (var k = 0; k < hide.length; k++) hide[k].hidden = true;
-    var date = document.querySelector('.dl .vline [data-head="date"]');
+    var date = document.querySelector('#download .vline [data-head="date"]');
     if (date && date.parentNode) date.parentNode.hidden = true;
   }
 
@@ -140,7 +141,7 @@
     var headDate = data[head].publishedAt && fmtDate(data[head].publishedAt);
     if (headDate) setHead('date', headDate);
 
-    var sub = document.querySelector('.dl .sub');
+    var sub = document.querySelector('#download .sub');
     if (sub) {
       var names = ORDER.filter(function (k) { return k === 'ios' || present.indexOf(k) >= 0; }).map(function (k) { return NAMES[k]; });
       var list = names.length > 1

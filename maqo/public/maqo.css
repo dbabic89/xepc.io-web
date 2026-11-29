@@ -428,14 +428,3 @@ svg.lg{width:30px;height:30px;border-radius:9px;background:none;display:block}
 .shot .ph .pnch{position:absolute;left:50%;top:.7em;width:1.1em;height:1.1em;margin-left:-.55em;border-radius:50%;background:#000;box-shadow:0 0 0 .15em rgba(128,128,128,.28);z-index:3}
 .shot .ph .hbar{position:absolute;left:50%;bottom:.5em;height:.4em;width:5.6em;margin-left:-2.8em;border-radius:99px;background:#1b2b3d;opacity:.85;z-index:2}
 .shot .ph.and .hbar{width:4em;margin-left:-2em;height:.3em;bottom:.6em;opacity:.7}
-
-/* Legal pages (privacy, terms, dpa): one readable column inside the grid. */
-.t.doc{grid-column:span 6;max-width:760px;width:100%;margin:0 auto;box-sizing:border-box;padding:32px 36px;overflow:visible;line-height:1.6;font-size:15px}
-.t.doc h1{font-size:28px;line-height:1.2;margin:0 0 6px}
-.t.doc h2{font-size:18px;line-height:1.3;margin:28px 0 8px}
-.t.doc p{margin:0 0 10px}
-.t.doc ul{margin:0 0 12px;padding-left:22px}
-.t.doc li{margin:0 0 6px}
-.t.doc a{text-decoration:underline}
-.t.doc .draft{display:inline-block;margin:0 0 14px;padding:4px 12px;border-radius:99px;background:var(--soft);color:var(--mu);font:600 12px ui-monospace,SFMono-Regular,Menlo,monospace}
-@media (max-width:640px){.t.doc{padding:22px 18px}.t.doc h1{font-size:24px}}

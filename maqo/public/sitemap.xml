@@ -21,4 +21,67 @@
       <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/"/>
       <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/"/>
   </url>
+  <url>
+    <loc>https://maqo.xepc.io/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/en/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/de/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/en/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/de/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/dpa/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/dpa/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/en/dpa/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/dpa/"/>
+  </url>
+  <url>
+    <loc>https://maqo.xepc.io/de/dpa/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://maqo.xepc.io/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://maqo.xepc.io/en/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://maqo.xepc.io/de/dpa/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://maqo.xepc.io/dpa/"/>
+  </url>
 </urlset>

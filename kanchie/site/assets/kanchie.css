@@ -349,7 +349,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .ftr .fl{display:flex;gap:16px;flex-wrap:wrap}
 
 /* legal pages (terms, privacy) */
-.doc{max-width:760px;display:block}
+.doc{max-width:760px;width:100%;justify-self:center;display:block}
 .doc h1{font-size:40px;margin-bottom:6px}
 .doc h2{font-size:18px;margin:26px 0 8px}
 .doc p,.doc li{max-width:68ch}

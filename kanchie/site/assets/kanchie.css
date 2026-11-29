@@ -346,6 +346,16 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .big-mail a:hover{text-decoration:underline}
 .ftr{display:flex;justify-content:space-between;gap:10px;padding:10px 26px 20px;font-size:12px;color:var(--mu);flex-wrap:wrap}
 .ftr a{text-decoration:underline}
+.ftr .fl{display:flex;gap:16px;flex-wrap:wrap}
+
+/* legal pages (terms, privacy) */
+.doc{max-width:760px;display:block}
+.doc h1{font-size:40px;margin-bottom:6px}
+.doc h2{font-size:18px;margin:26px 0 8px}
+.doc p,.doc li{max-width:68ch}
+.doc p+p{margin-top:8px}
+.doc ul{margin:0;padding-left:20px}
+.doc .draft{display:inline-block;color:#16171b;background:#F5B53F;padding:3px 10px;border-radius:99px;font-weight:700;margin-bottom:14px}
 
 /* ---------- hero plate: icon pattern, devices, platform pill ---------- */
 .t.hx{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:24px;padding:40px;min-height:500px}

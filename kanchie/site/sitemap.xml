@@ -21,4 +21,46 @@
       <xhtml:link rel="alternate" hreflang="de" href="https://getkanchie.xepc.io/de/"/>
       <xhtml:link rel="alternate" hreflang="x-default" href="https://getkanchie.xepc.io/"/>
   </url>
+  <url>
+    <loc>https://getkanchie.xepc.io/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://getkanchie.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://getkanchie.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://getkanchie.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://getkanchie.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://getkanchie.xepc.io/en/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://getkanchie.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://getkanchie.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://getkanchie.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://getkanchie.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://getkanchie.xepc.io/de/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://getkanchie.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://getkanchie.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://getkanchie.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://getkanchie.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://getkanchie.xepc.io/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://getkanchie.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://getkanchie.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://getkanchie.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://getkanchie.xepc.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://getkanchie.xepc.io/en/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://getkanchie.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://getkanchie.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://getkanchie.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://getkanchie.xepc.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://getkanchie.xepc.io/de/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://getkanchie.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://getkanchie.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://getkanchie.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://getkanchie.xepc.io/privacy/"/>
+  </url>
 </urlset>

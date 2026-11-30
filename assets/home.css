@@ -202,3 +202,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
  .hx .hx-ph{width:92px}
  .hx .hx-tr-pill{right:22px}
 }
+
+/* Brand word: "Može" is always the brand red, on a white chip when the tile itself is red. */
+.brand-moze{color:#ED2939}
+.acc .brand-moze{background:#fff;color:#ED2939;padding:0 .2em;border-radius:.18em}

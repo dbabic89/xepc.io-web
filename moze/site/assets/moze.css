@@ -1,4 +1,4 @@
-/* Kanchie landing (getkanchie.xepc.io): bento tile layout, dark only (owner decision), single language. */
+/* Može landing (getmoze.xepc.io): bento tile layout, dark only (owner decision), single language. */
 @font-face{font-family:Figtree;font-style:normal;font-display:swap;font-weight:300 900;src:url(figtree.ttf) format("truetype")}
 
 :root{
@@ -18,7 +18,7 @@ a{color:inherit;text-decoration:none}
 svg.i{width:18px;height:18px;flex:none}
 [id]{scroll-margin-top:12px}
 
-/* Not live yet: the Kanchie app is not released. Drop .soon when it is. */
+/* Not live yet: the Može app is not released. Drop .soon when it is. */
 .soon{cursor:default;pointer-events:none}
 /* Same amber coming-soon chip as .chip and the Maqo / xepc.io pages. */
 .soon em{display:inline-flex;align-items:center;font-style:normal;font-size:11.5px;font-weight:700;text-transform:none;letter-spacing:0;margin-left:8px;padding:3px 9px;border-radius:99px;background:#F5B53F;color:#16171b}
@@ -100,7 +100,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .nk .b.d,.nk-ph .b.d{background:var(--k-bar2)}
 .nk .b.w,.nk-ph .b.w{background:rgba(255,255,255,.7)}
 .nk .tb{height:3.4em;flex:none;display:flex;align-items:center;gap:.9em;padding:0 1.2em;background:var(--k-p2);border-bottom:1px solid var(--k-ln)}
-.nk .mk,.nk-ph .mk{width:2em;height:2em;border-radius:.5em;flex:none;background:url(kanchie-mark.svg) center/cover}
+.nk .mk,.nk-ph .mk{width:2em;height:2em;border-radius:.5em;flex:none;background:url(moze-mark.svg) center/cover}
 .nk .tt{font-size:1.3em;font-weight:800;color:var(--k-ink);white-space:nowrap}
 .nk .bd{flex:1;display:grid;grid-template-columns:11em minmax(0,1fr);min-height:0}
 .nk .sb{background:var(--k-acc);padding:1.2em .8em;display:flex;flex-direction:column;gap:.45em}
@@ -400,3 +400,17 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
   .ftr{flex-direction:column;padding:10px 18px 18px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Brand word: "Može" is always the brand red, on a white chip when the tile itself is red. */
+.brand-moze{color:var(--acc)}
+.acc .brand-moze,.pk7 .hot .brand-moze{background:#fff;color:var(--acc);padding:0 .2em;border-radius:.18em}
+
+/* Question and answer exchanges: the brand is a conversation, the answer is always "Može". */
+.conv h2{font-size:34px;line-height:1.05}
+.conv>p{margin-top:6px}
+.conv ul{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.conv li{background:var(--soft);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.conv li span{color:var(--mu);font-size:14px}
+.conv li b{font-size:22px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.conv li b i{font-style:normal;color:var(--ink);text-transform:none;font-size:15px;font-weight:600}
+@media (max-width:640px){.conv ul{grid-template-columns:1fr}.conv h2{font-size:26px}}

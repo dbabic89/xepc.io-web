@@ -208,50 +208,76 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
 .acc .brand-moze{color:inherit}
 .prod .punch{font-size:22px;line-height:1.15;font-weight:700;letter-spacing:-.02em;margin:4px 0 10px}
 
-/* Riješeno (violet) and Odmah (teal) tiles: same plate as Može, own accent and mockup. */
-.tr{--acc:#9B51E0;--accInk:#fff}
-.to{--acc:#0B8A73;--accInk:#fff}
+/* Riješeno (rose) and Odmah (olive) tiles: same plate as Može, own accent and mockup. */
+.tr{--acc:#B24A63;--accInk:#fff}
+.to{--acc:#6E7A44;--accInk:#fff}
 .tr h2,.to h2{font-size:48px}
-.brand-rijeseno{color:#9B51E0}
-.brand-odmah{color:#0B8A73}
+.brand-rijeseno{color:#B24A63}
+.brand-odmah{color:#6E7A44}
 .acc .brand-rijeseno,.acc .brand-odmah{color:inherit}
 .hx-rs,.hx-os{display:grid;grid-template-columns:22% minmax(0,1fr);height:100%;font:7.5px/1.3 var(--ff)}
 .hx-rs{background:#fff;color:#161a22}
-.hx-rs .hx-sd{background:#9B51E0}
+.hx-rs .hx-sd{background:#B24A63}
 .hx-rs .hx-sd em{color:rgba(255,255,255,.8)}
 .hx-rs .hx-sd em.hx-on{background:rgba(0,0,0,.18);color:#fff}
-.hx-rs .hx-br i.hx-on{background:#9B51E0}
+.hx-rs .hx-br i.hx-on{background:#B24A63}
 .hx-cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
-.hx-cg i{height:9px;border-radius:2px;background:#f1ecf8}
-.hx-cg i.hx-on{background:#9B51E0}
+.hx-cg i{height:9px;border-radius:2px;background:#f6e8ec}
+.hx-cg i.hx-on{background:#B24A63}
 .hx-cg i.hx-x{background:#f6e3e8}
 .hx-rp{background:#fff;color:#161a22;height:100%;padding:18px 7px 7px;display:flex;flex-direction:column;gap:5px}
 .hx-rp .hx-cg i{height:12px}
-.hx-rp .hx-send{margin-top:auto;background:#9B51E0;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
+.hx-rp .hx-send{margin-top:auto;background:#B24A63;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
 .hx-rp .hx-send s{width:30%;background:rgba(255,255,255,.75)}
-.hx-os{background:#0f1716;color:#EEF5F3}
-.hx-os .hx-sd{background:#0B8A73}
+.hx-os{background:#13150B;color:#F3F5EC}
+.hx-os .hx-sd{background:#6E7A44}
 .hx-os .hx-sd em{color:rgba(255,255,255,.8)}
 .hx-os .hx-sd em.hx-on{background:rgba(0,0,0,.2);color:#fff}
-.hx-os s{background:#28403b}
-.hx-os s.hx-t{background:#4f6e67}
+.hx-os s{background:#363d24}
+.hx-os s.hx-t{background:#6a7547}
 .hx-os .hx-mn{gap:5px}
 .hx-dc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;flex:1}
-.hx-dc>div{background:#172422;border-radius:4px;padding:4px;display:flex;flex-direction:column;gap:3px}
-.hx-dc s.hx-hd{background:#6c8c85;width:45%}
-.hx-dc b{display:block;border-radius:3px;background:rgba(11,138,115,.35);box-shadow:inset 2px 0 0 #2fd1b0}
-.hx-dc b.hx-on{background:#0B8A73;box-shadow:none}
-.hx-op{background:#0c1312;color:#EEF5F3;height:100%;padding:18px 6px 6px;display:flex;flex-direction:column;gap:4px}
-.hx-op s{background:#28403b}
-.hx-op s.hx-t{background:#4f6e67}
+.hx-dc>div{background:#1f2315;border-radius:4px;padding:4px;display:flex;flex-direction:column;gap:3px}
+.hx-dc s.hx-hd{background:#8a9566;width:45%}
+.hx-dc b{display:block;border-radius:3px;background:rgba(110,122,68,.35);box-shadow:inset 2px 0 0 #B9C39B}
+.hx-dc b.hx-on{background:#6E7A44;box-shadow:none}
+.hx-op{background:#0e1008;color:#F3F5EC;height:100%;padding:18px 6px 6px;display:flex;flex-direction:column;gap:4px}
+.hx-op s{background:#363d24}
+.hx-op s.hx-t{background:#6a7547}
 .hx-op .hx-days{display:flex;gap:3px}
-.hx-op .hx-days span{flex:1;padding:4px 0;border-radius:5px;background:#172422;display:grid;place-items:center}
+.hx-op .hx-days span{flex:1;padding:4px 0;border-radius:5px;background:#1f2315;display:grid;place-items:center}
 .hx-op .hx-days span s{width:60%;height:4px}
-.hx-op .hx-days .hx-on{background:#0B8A73}
+.hx-op .hx-days .hx-on{background:#6E7A44}
 .hx-op .hx-days .hx-on s{background:rgba(255,255,255,.7)}
 .hx-op .hx-sl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
-.hx-op .hx-sl i{height:11px;border-radius:4px;background:#172422;box-shadow:inset 0 0 0 1px #28403b}
-.hx-op .hx-sl i.hx-on{background:#0B8A73;box-shadow:none}
-.hx-op .hx-book{margin-top:auto;background:#0B8A73;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
+.hx-op .hx-sl i{height:11px;border-radius:4px;background:#1f2315;box-shadow:inset 0 0 0 1px #363d24}
+.hx-op .hx-sl i.hx-on{background:#6E7A44;box-shadow:none}
+.hx-op .hx-book{margin-top:auto;background:#6E7A44;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
 .hx-op .hx-book s{width:30%;background:rgba(255,255,255,.7)}
 @media (max-width:700px){.tr h2,.to h2{font-size:36px}}
+
+/* Ajde (amber) tile: amber plate with dark ink; map mockup in the app's dark "Noc" theme. */
+.ta{--acc:#E3B454;--accInk:#14181A}
+.ta h2{font-size:48px}
+.brand-ajde{color:#946A16}
+.acc .brand-ajde{color:inherit}
+.hx-as{background:#0E1113;color:#F5F3EE}
+.hx-as .hx-sd{background:#161C1F}
+.hx-as .hx-sd em{color:rgba(245,243,238,.7)}
+.hx-as .hx-sd em.hx-on{background:rgba(227,180,84,.2);color:#E3B454}
+.hx-as s{background:#2a3338}
+.hx-as s.hx-t{background:#46535a}
+.hx-map{position:relative;flex:1;min-height:70px;border-radius:5px;overflow:hidden;background:#1a2326}
+.hx-map::before{content:"";position:absolute;left:-10%;top:55%;width:70%;height:55%;border-radius:50%;background:#1d3a44}
+.hx-map svg{position:absolute;inset:0;width:100%;height:100%}
+.hx-map i{position:absolute;width:7px;height:7px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#E3B454;box-shadow:0 0 0 1.5px #0E1113}
+.hx-map i.hx-g{background:#5FB3A6}
+.hx-as .hx-tr{border-color:#2a3338}
+.hx-ap{background:#0E1113;color:#F5F3EE;height:100%;padding:18px 6px 6px;display:flex;flex-direction:column;gap:4px}
+.hx-ap s{background:#2a3338}
+.hx-ap s.hx-t{background:#46535a}
+.hx-ap .hx-map{min-height:60px;flex:none;height:90px}
+.hx-ap .hx-tr{border-color:#2a3338}
+.hx-ap .hx-go{margin-top:auto;background:#E3B454;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
+.hx-ap .hx-go s{width:30%;background:rgba(20,24,26,.6)}
+@media (max-width:700px){.ta h2{font-size:36px}}

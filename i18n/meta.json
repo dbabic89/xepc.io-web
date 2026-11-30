@@ -175,6 +175,19 @@
        "@id": "https://xepc.io/#org"
       },
       "inLanguage": "en"
+     },
+     {
+      "@type": "SoftwareApplication",
+      "@id": "https://xepc.io/#ajde",
+      "name": "Ajde",
+      "url": "https://ajde.xepc.io/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Android, iOS",
+      "description": "An app for discovering hidden places, trails and road trips in the Balkans: map, outings with friends, challenges and badges. Bosnia and Herzegovina for now.",
+      "publisher": {
+       "@id": "https://xepc.io/#org"
+      },
+      "inLanguage": "en"
      }
     ]
    }
@@ -350,6 +363,19 @@
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Android, iOS, Web",
       "description": "Online-Terminbuchung für Salons und Dienstleister in Bosnien und Herzegowina: freie Termine, Erinnerungen, Warteliste und ein Kalender für den Salon.",
+      "publisher": {
+       "@id": "https://xepc.io/#org"
+      },
+      "inLanguage": "de"
+     },
+     {
+      "@type": "SoftwareApplication",
+      "@id": "https://xepc.io/#ajde",
+      "name": "Ajde",
+      "url": "https://ajde.xepc.io/",
+      "applicationCategory": "TravelApplication",
+      "operatingSystem": "Android, iOS",
+      "description": "Eine App zum Entdecken versteckter Orte, Wege und Roadtrips auf dem Balkan: Karte, Ausflüge mit Freunden, Challenges und Abzeichen. Vorerst Bosnien und Herzegowina.",
       "publisher": {
        "@id": "https://xepc.io/#org"
       },

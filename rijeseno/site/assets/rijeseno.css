@@ -3,7 +3,7 @@
 
 :root{
   --bg:#0F0D0A;--tile:#1E1A15;--ink:#F5F3EE;--mu:#9B978F;--line:#2F2920;--soft:#2A241C;
-  --acc:#9B51E0;--accInk:#fff;--ff:Figtree,system-ui,sans-serif;
+  --acc:#B24A63;--accInk:#fff;--ff:Figtree,system-ui,sans-serif;
   color-scheme:dark;
 }
 *{box-sizing:border-box;min-width:0}
@@ -92,7 +92,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 
 /* app illustrations (desktop window, phones); sizing scales with the container */
 .nk-w{container-type:inline-size;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 24px 40px -24px rgba(0,0,0,.7);width:100%}
-.nk,.nk-ph{--k-bg:#14110D;--k-p:#1E1A15;--k-p2:#2A241C;--k-ln:#2F2920;--k-ink:#F5F3EE;--k-mu:#9B978F;--k-acc:#9B51E0;--k-ok:#46d98a;--k-wn:#F5B53F;--k-dl:#7aa7ff;--k-bar:#3a3329;--k-bar2:#4a4238;
+.nk,.nk-ph{--k-bg:#14110D;--k-p:#1E1A15;--k-p2:#2A241C;--k-ln:#2F2920;--k-ink:#F5F3EE;--k-mu:#9B978F;--k-acc:#B24A63;--k-ok:#46d98a;--k-wn:#F5B53F;--k-dl:#7aa7ff;--k-bar:#3a3329;--k-bar2:#4a4238;
  font-family:Figtree,system-ui,sans-serif;color:var(--k-ink);line-height:1.2;text-transform:none;letter-spacing:0}
 .nk{font-size:calc(100cqw/64);display:flex;flex-direction:column;width:100%;overflow:hidden;background:var(--k-bg)}
 .nk *,.nk-ph *{min-width:0;box-sizing:border-box}
@@ -165,7 +165,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .nk .sw.on::after{left:1.5em;background:#fff}
 .nk .plot{position:relative;flex:1;min-height:0;background:repeating-linear-gradient(to bottom,transparent 0,transparent calc(25% - 1px),var(--k-ln) calc(25% - 1px),var(--k-ln) 25%)}
 .nk .bars{position:absolute;inset:0;display:flex;align-items:flex-end;gap:.8em;padding:0 .4em}
-.nk .bars i{flex:1;border-radius:.25em .25em 0 0;background:#4a2d66}
+.nk .bars i{flex:1;border-radius:.25em .25em 0 0;background:#5A2634}
 .nk .xl{display:flex;justify-content:space-around;gap:.5em;flex:none}
 .nk .xl .b{width:1.6em;height:.7em}
 .nk .big{font-size:2em;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
@@ -235,7 +235,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .nk .gl:first-child{border-top:0}
 .nk .gl .rk{font-size:1.25em;font-weight:900;color:var(--k-mu);text-align:center}
 .nk .gl .av{width:2.4em;height:2.4em;border-radius:50%;background:var(--k-bar2)}
-.nk .gl .av.a2{background:#4a2d66}
+.nk .gl .av.a2{background:#5A2634}
 .nk .gl .av.a3{background:#4a3a28}
 .nk .gl .tx{display:flex;flex-direction:column;gap:.55em}
 .nk .gl .vc{font-size:1.2em;font-weight:800;white-space:nowrap}
@@ -440,7 +440,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .nk .vds{display:flex;gap:.7em;flex:none;flex-wrap:wrap}
 .nk .vd{display:flex;align-items:center;gap:.6em;background:var(--k-p);border:1px solid var(--k-ln);border-radius:99px;padding:.35em .8em .35em .35em}
 .nk .vd i{width:1.9em;height:1.9em;border-radius:50%;background:var(--k-bar2);flex:none}
-.nk .vd i.a2{background:#4a2d66}.nk .vd i.a3{background:#4a3a28}
+.nk .vd i.a2{background:#5A2634}.nk .vd i.a3{background:#4a3a28}
 .nk .vd em{width:1em;height:1em;border-radius:50%;background:var(--k-ok);flex:none}
 .nk .lgd{display:flex;gap:1.4em;align-items:center;font-size:1.1em;color:var(--k-mu);font-weight:600;flex:none}
 .nk .lgd i{display:inline-block;width:.9em;height:.9em;border-radius:.25em;margin-right:.45em;vertical-align:-.1em;background:var(--k-acc)}
@@ -449,7 +449,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 /* vendor picker on the phone */
 .nk-ph .vr{display:grid;grid-template-columns:2.8em minmax(0,1fr) 1.6em;gap:.7em;align-items:center;background:var(--k-p);border-radius:.8em;padding:.6em;flex:none}
 .nk-ph .vr .th{width:2.8em;height:2.8em;border-radius:.6em;background:#3a2f24}
-.nk-ph .vr .th.b2{background:#4a2d66}.nk-ph .vr .th.b3{background:#33281f}
+.nk-ph .vr .th.b2{background:#5A2634}.nk-ph .vr .th.b3{background:#33281f}
 .nk-ph .vr .tx{display:flex;flex-direction:column;gap:.5em}
 .nk-ph .ck{width:1.6em;height:1.6em;border-radius:.45em;border:2px solid var(--k-bar2);position:relative}
 .nk-ph .ck.on{background:var(--k-acc);border-color:var(--k-acc)}

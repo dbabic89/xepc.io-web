@@ -149,6 +149,32 @@
        "@id": "https://xepc.io/#org"
       },
       "inLanguage": "en"
+     },
+     {
+      "@type": "SoftwareApplication",
+      "@id": "https://xepc.io/#rijeseno",
+      "name": "Riješeno",
+      "url": "https://rijeseno.xepc.io/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "An app for planning weddings and private celebrations in Bosnia and Herzegovina: vendors, shared free dates, inquiries and bookings, budget and guest list.",
+      "publisher": {
+       "@id": "https://xepc.io/#org"
+      },
+      "inLanguage": "en"
+     },
+     {
+      "@type": "SoftwareApplication",
+      "@id": "https://xepc.io/#odmah",
+      "name": "Odmah",
+      "url": "https://odmah.xepc.io/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "Online appointment booking for salons and service businesses in Bosnia and Herzegovina: free slots, reminders, waitlist and a calendar for the salon.",
+      "publisher": {
+       "@id": "https://xepc.io/#org"
+      },
+      "inLanguage": "en"
      }
     ]
    }
@@ -298,6 +324,32 @@
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Android, macOS, Windows",
       "description": "Ein Betriebssystem, das Lager, Produktion, Verkauf, Zahlungen und Buchhaltung an einem Ort führt.",
+      "publisher": {
+       "@id": "https://xepc.io/#org"
+      },
+      "inLanguage": "de"
+     },
+     {
+      "@type": "SoftwareApplication",
+      "@id": "https://xepc.io/#rijeseno",
+      "name": "Riješeno",
+      "url": "https://rijeseno.xepc.io/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "Eine App zur Planung von Hochzeiten und privaten Feiern in Bosnien und Herzegowina: Dienstleister, gemeinsame freie Termine, Anfragen und Buchungen, Budget und Gästeliste.",
+      "publisher": {
+       "@id": "https://xepc.io/#org"
+      },
+      "inLanguage": "de"
+     },
+     {
+      "@type": "SoftwareApplication",
+      "@id": "https://xepc.io/#odmah",
+      "name": "Odmah",
+      "url": "https://odmah.xepc.io/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android, iOS, Web",
+      "description": "Online-Terminbuchung für Salons und Dienstleister in Bosnien und Herzegowina: freie Termine, Erinnerungen, Warteliste und ein Kalender für den Salon.",
       "publisher": {
        "@id": "https://xepc.io/#org"
       },

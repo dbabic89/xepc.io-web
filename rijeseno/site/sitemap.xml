@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://rijeseno.xepc.io/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/en/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/de/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/en/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/de/terms/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/terms/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/terms/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/terms/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/terms/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/en/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/privacy/"/>
+  </url>
+  <url>
+    <loc>https://rijeseno.xepc.io/de/privacy/</loc>
+      <xhtml:link rel="alternate" hreflang="hr" href="https://rijeseno.xepc.io/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://rijeseno.xepc.io/en/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="de" href="https://rijeseno.xepc.io/de/privacy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://rijeseno.xepc.io/privacy/"/>
+  </url>
+</urlset>

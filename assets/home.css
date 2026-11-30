@@ -207,3 +207,51 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
 .brand-moze{color:#ED2939}
 .acc .brand-moze{color:inherit}
 .prod .punch{font-size:22px;line-height:1.15;font-weight:700;letter-spacing:-.02em;margin:4px 0 10px}
+
+/* Riješeno (violet) and Odmah (teal) tiles: same plate as Može, own accent and mockup. */
+.tr{--acc:#9B51E0;--accInk:#fff}
+.to{--acc:#0B8A73;--accInk:#fff}
+.tr h2,.to h2{font-size:48px}
+.brand-rijeseno{color:#9B51E0}
+.brand-odmah{color:#0B8A73}
+.acc .brand-rijeseno,.acc .brand-odmah{color:inherit}
+.hx-rs,.hx-os{display:grid;grid-template-columns:22% minmax(0,1fr);height:100%;font:7.5px/1.3 var(--ff)}
+.hx-rs{background:#fff;color:#161a22}
+.hx-rs .hx-sd{background:#9B51E0}
+.hx-rs .hx-sd em{color:rgba(255,255,255,.8)}
+.hx-rs .hx-sd em.hx-on{background:rgba(0,0,0,.18);color:#fff}
+.hx-rs .hx-br i.hx-on{background:#9B51E0}
+.hx-cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.hx-cg i{height:9px;border-radius:2px;background:#f1ecf8}
+.hx-cg i.hx-on{background:#9B51E0}
+.hx-cg i.hx-x{background:#f6e3e8}
+.hx-rp{background:#fff;color:#161a22;height:100%;padding:18px 7px 7px;display:flex;flex-direction:column;gap:5px}
+.hx-rp .hx-cg i{height:12px}
+.hx-rp .hx-send{margin-top:auto;background:#9B51E0;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
+.hx-rp .hx-send s{width:30%;background:rgba(255,255,255,.75)}
+.hx-os{background:#0f1716;color:#EEF5F3}
+.hx-os .hx-sd{background:#0B8A73}
+.hx-os .hx-sd em{color:rgba(255,255,255,.8)}
+.hx-os .hx-sd em.hx-on{background:rgba(0,0,0,.2);color:#fff}
+.hx-os s{background:#28403b}
+.hx-os s.hx-t{background:#4f6e67}
+.hx-os .hx-mn{gap:5px}
+.hx-dc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;flex:1}
+.hx-dc>div{background:#172422;border-radius:4px;padding:4px;display:flex;flex-direction:column;gap:3px}
+.hx-dc s.hx-hd{background:#6c8c85;width:45%}
+.hx-dc b{display:block;border-radius:3px;background:rgba(11,138,115,.35);box-shadow:inset 2px 0 0 #2fd1b0}
+.hx-dc b.hx-on{background:#0B8A73;box-shadow:none}
+.hx-op{background:#0c1312;color:#EEF5F3;height:100%;padding:18px 6px 6px;display:flex;flex-direction:column;gap:4px}
+.hx-op s{background:#28403b}
+.hx-op s.hx-t{background:#4f6e67}
+.hx-op .hx-days{display:flex;gap:3px}
+.hx-op .hx-days span{flex:1;padding:4px 0;border-radius:5px;background:#172422;display:grid;place-items:center}
+.hx-op .hx-days span s{width:60%;height:4px}
+.hx-op .hx-days .hx-on{background:#0B8A73}
+.hx-op .hx-days .hx-on s{background:rgba(255,255,255,.7)}
+.hx-op .hx-sl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.hx-op .hx-sl i{height:11px;border-radius:4px;background:#172422;box-shadow:inset 0 0 0 1px #28403b}
+.hx-op .hx-sl i.hx-on{background:#0B8A73;box-shadow:none}
+.hx-op .hx-book{margin-top:auto;background:#0B8A73;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
+.hx-op .hx-book s{width:30%;background:rgba(255,255,255,.7)}
+@media (max-width:700px){.tr h2,.to h2{font-size:36px}}

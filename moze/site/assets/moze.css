@@ -403,7 +403,8 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 
 /* Brand word: "Može" is always the brand red, on a white chip when the tile itself is red. */
 .brand-moze{color:var(--acc)}
-.acc .brand-moze,.pk7 .hot .brand-moze{background:#fff;color:var(--acc);padding:0 .2em;border-radius:.18em}
+.acc .brand-moze{color:inherit}
+.pk7 .hot .brand-moze{background:#fff;color:var(--acc);padding:0 .2em;border-radius:.18em}
 
 /* Question and answer exchanges: the brand is a conversation, the answer is always "Može". */
 .conv h2{font-size:34px;line-height:1.05}

@@ -256,21 +256,21 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
 .hx-op .hx-book s{width:30%;background:rgba(255,255,255,.7)}
 @media (max-width:700px){.tr h2,.to h2{font-size:36px}}
 
-/* Ajde (amber) tile: amber plate with dark ink; map mockup in the app's dark "Noc" theme. */
-.ta{--acc:#E3B454;--accInk:#14181A}
+/* Ajde (petrol) tile: petrol plate with white ink; map mockup in the app's dark "Noc" theme. */
+.ta{--acc:#1E7A8C;--accInk:#fff}
 .ta h2{font-size:48px}
-.brand-ajde{color:#946A16}
+.brand-ajde{color:#1E7A8C}
 .acc .brand-ajde{color:inherit}
 .hx-as{background:#0E1113;color:#F5F3EE}
 .hx-as .hx-sd{background:#161C1F}
 .hx-as .hx-sd em{color:rgba(245,243,238,.7)}
-.hx-as .hx-sd em.hx-on{background:rgba(227,180,84,.2);color:#E3B454}
+.hx-as .hx-sd em.hx-on{background:rgba(36,147,169,.2);color:#2493A9}
 .hx-as s{background:#2a3338}
 .hx-as s.hx-t{background:#46535a}
 .hx-map{position:relative;flex:1;min-height:70px;border-radius:5px;overflow:hidden;background:#1a2326}
 .hx-map::before{content:"";position:absolute;left:-10%;top:55%;width:70%;height:55%;border-radius:50%;background:#1d3a44}
 .hx-map svg{position:absolute;inset:0;width:100%;height:100%}
-.hx-map i{position:absolute;width:7px;height:7px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#E3B454;box-shadow:0 0 0 1.5px #0E1113}
+.hx-map i{position:absolute;width:7px;height:7px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#2493A9;box-shadow:0 0 0 1.5px #0E1113}
 .hx-map i.hx-g{background:#5FB3A6}
 .hx-as .hx-tr{border-color:#2a3338}
 .hx-ap{background:#0E1113;color:#F5F3EE;height:100%;padding:18px 6px 6px;display:flex;flex-direction:column;gap:4px}
@@ -278,6 +278,6 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
 .hx-ap s.hx-t{background:#46535a}
 .hx-ap .hx-map{min-height:60px;flex:none;height:90px}
 .hx-ap .hx-tr{border-color:#2a3338}
-.hx-ap .hx-go{margin-top:auto;background:#E3B454;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
-.hx-ap .hx-go s{width:30%;background:rgba(20,24,26,.6)}
+.hx-ap .hx-go{margin-top:auto;background:#1E7A8C;border-radius:6px;padding:7px 6px;display:flex;justify-content:space-between}
+.hx-ap .hx-go s{width:30%;background:rgba(255,255,255,.7)}
 @media (max-width:700px){.ta h2{font-size:36px}}

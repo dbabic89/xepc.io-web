@@ -35,7 +35,7 @@
       }
       patEl.innerHTML = pat; patEl.dataset.k = key;
     }
-    var blocks = (txt ? textRects(txt) : []).concat([tile.querySelector('.aj-ph'), tile.querySelector('.hx-plats')]
+    var blocks = (txt ? textRects(txt) : []).concat([tile.querySelector('.nh-lap'), tile.querySelector('.nh-dev > .nk-ph'), tile.querySelector('.hx-plats')]
       .filter(Boolean).map(function (el) { return el.getBoundingClientRect(); }));
     var narrow = tr0.width < 560, m = narrow ? 3 : 8;
     var free = [];

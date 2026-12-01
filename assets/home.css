@@ -194,7 +194,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
 .hx .hx-pat .hx-ic.hx-hot:not(.hx-cold) svg{filter:drop-shadow(0 4px 5px rgba(0,0,0,.25))}
 .t.hx{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:24px;padding:40px;min-height:500px}
 .t.hx>.hx-deco{position:absolute;inset:0;z-index:0}
-.t.hx>.hx-deco+div{position:relative;z-index:3;align-self:center}
+.t.hx>.hx-deco+div{position:relative;z-index:3;align-self:start}
 @media (max-width:700px){
  .t.hx{grid-template-columns:minmax(0,1fr);padding:26px 22px;min-height:0}
  .t.hx>.hx-deco+div{padding-top:34px}

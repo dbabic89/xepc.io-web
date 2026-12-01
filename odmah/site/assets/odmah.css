@@ -277,16 +277,20 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .nk-ph .hbar{position:absolute;left:50%;bottom:.5em;height:.4em;width:5.6em;margin-left:-2.8em;border-radius:99px;background:var(--k-ink);opacity:.85;z-index:2}
 .nk-ph.and .hbar{width:4em;margin-left:-2em;height:.3em;bottom:.6em;opacity:.7}
 /* hero */
-.nh-dev{container-type:inline-size;position:relative;padding:30px 0 30px 40px}
-.nh-lap .nh-scr{background:#111317;border-radius:14px 14px 4px 4px;padding:9px 9px 12px;box-shadow:0 30px 50px -28px rgba(0,0,0,.6)}
-.nh-lap .nh-scr>div{aspect-ratio:16/10;border-radius:4px;overflow:hidden}
-.nh-lap .nh-scr .nk-w{height:100%;border-radius:0;box-shadow:none}
-.nh-lap .nh-scr .nk{height:100%}
-.nh-lap .nh-base{height:13px;margin:0 -7%;background:linear-gradient(#e4e6ea,#a9adb5);border-radius:2px 2px 14px 14px;position:relative}
-.nh-lap .nh-base::before{content:"";position:absolute;left:50%;top:0;width:16%;height:5px;transform:translateX(-50%);background:#c3c6cc;border-radius:0 0 6px 6px}
-.nh-dev>.nk-ph{position:absolute;left:0;bottom:6px;font-size:calc(100cqw / 76);z-index:3;box-shadow:0 26px 40px -20px rgba(0,0,0,.6)}
-.nk.hero .mn{padding:1.2em;gap:1em}
-.nk.hero .cd{padding:.9em;gap:.6em}
+.nh-dev{container-type:inline-size;position:relative;display:flex;justify-content:center;align-items:flex-start;padding:24px 0}
+/* two phones of one size: client (front, higher) and business (behind, lower), slightly overlapping */
+.nh-dev>.nk-ph{position:relative;font-size:min(calc(100cqw / 36),11px);z-index:3;box-shadow:0 26px 40px -20px rgba(0,0,0,.6)}
+.nh-dev>.nk-ph+.nk-ph{z-index:2;margin:3.2em 0 0 -1.6em}
+.nh-dev>.nk-ph .dc{grid-template-columns:2.9em repeat(2,minmax(0,1fr));gap:.5em}
+.nh-dev>.nk-ph .ap{padding:.5em .6em}
+.nh-dev>.nk-ph .vds{flex-wrap:nowrap;gap:.4em}
+.nh-dev>.nk-ph .vd{flex:1;gap:.35em;padding:.3em .45em .3em .3em}
+.nh-dev>.nk-ph .vd i{width:1.5em;height:1.5em}
+.nh-dev>.nk-ph .vd em{width:.8em;height:.8em}
+.nh-dev>.nk-ph .vd .b{flex:1 1 0}
+.nh-dev>.nk-ph .mc{gap:.3em}
+.nh-dev>.nk-ph .mc span{font-size:1em}
+.nh-dev>.nk-ph .lgd{flex-wrap:wrap;gap:.3em 1em;font-size:1em}
 
 
 /* comparison */
@@ -395,7 +399,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
   .dl .act{grid-column:1/-1;justify-content:flex-start}
   .t.hx{grid-template-columns:minmax(0,1fr);padding:26px 22px;min-height:0}
   .t.hx>.hx-deco+div{padding-top:34px}
-  .nh-dev{padding:10px 0 10px 26px}
+  .nh-dev{padding:10px 0}
   .hx .hx-tr-pill{right:22px}
   .ftr{flex-direction:column;padding:10px 18px 18px}
 }
@@ -431,18 +435,18 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:900;text-transform:uppercase
 .nk-ph .sub{font-size:1.05em;font-weight:600;color:var(--k-mu)}
 /* ---------- Odmah mockups ---------- */
 /* day calendar: one column per staff member, appointments as filled blocks */
-.nk .dc{flex:1;min-height:0;display:grid;grid-template-columns:3.4em repeat(3,minmax(0,1fr));gap:.8em}
-.nk .dc .tc{display:flex;flex-direction:column;justify-content:space-between;font-size:1.05em;font-weight:700;color:var(--k-mu);padding:3.2em 0 .4em;font-variant-numeric:tabular-nums}
-.nk .dc .sc{display:flex;flex-direction:column;gap:.55em;min-height:0}
-.nk .dc .sh{display:flex;align-items:center;gap:.6em;height:2.4em;flex:none}
-.nk .dc .sh i{width:2.2em;height:2.2em;border-radius:50%;background:var(--k-bar2);flex:none}
-.nk .dc .sh i.a2{background:#3B4224}.nk .dc .sh i.a3{background:#4a3a28}
-.nk .ap{border-radius:.7em;padding:.6em .8em;display:flex;flex-direction:column;gap:.45em;background:rgba(110,122,68,.24);min-height:0;overflow:hidden}
-.nk .ap em{font-style:normal;font-size:1.1em;font-weight:800;color:#6EDCC4;font-variant-numeric:tabular-nums}
-.nk .ap.f{background:var(--k-acc)}
-.nk .ap.f em{color:#fff}
-.nk .ap.f .b{background:rgba(255,255,255,.5)}
-.nk .ap.e{background:none;border:1px dashed var(--k-ln)}
+.nk .dc,.nk-ph .dc{flex:1;min-height:0;display:grid;grid-template-columns:3.4em repeat(3,minmax(0,1fr));gap:.8em}
+.nk .dc .tc,.nk-ph .dc .tc{display:flex;flex-direction:column;justify-content:space-between;font-size:1.05em;font-weight:700;color:var(--k-mu);padding:3.2em 0 .4em;font-variant-numeric:tabular-nums}
+.nk .dc .sc,.nk-ph .dc .sc{display:flex;flex-direction:column;gap:.55em;min-height:0}
+.nk .dc .sh,.nk-ph .dc .sh{display:flex;align-items:center;gap:.6em;height:2.4em;flex:none}
+.nk .dc .sh i,.nk-ph .dc .sh i{width:2.2em;height:2.2em;border-radius:50%;background:var(--k-bar2);flex:none}
+.nk .dc .sh i.a2,.nk-ph .dc .sh i.a2{background:#3B4224}.nk .dc .sh i.a3,.nk-ph .dc .sh i.a3{background:#4a3a28}
+.nk .ap,.nk-ph .ap{border-radius:.7em;padding:.6em .8em;display:flex;flex-direction:column;gap:.45em;background:rgba(110,122,68,.24);min-height:0;overflow:hidden}
+.nk .ap em,.nk-ph .ap em{font-style:normal;font-size:1.1em;font-weight:800;color:#6EDCC4;font-variant-numeric:tabular-nums}
+.nk .ap.f,.nk-ph .ap.f{background:var(--k-acc)}
+.nk .ap.f em,.nk-ph .ap.f em{color:#fff}
+.nk .ap.f .b,.nk-ph .ap.f .b{background:rgba(255,255,255,.5)}
+.nk .ap.e,.nk-ph .ap.e{background:none;border:1px dashed var(--k-ln)}
 /* public business page */
 .nk .bp{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.1em}
 .nk .cover{height:7em;border-radius:.9em;background:linear-gradient(135deg,#3B4224,#33281f);flex:none}

@@ -62,6 +62,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
 
 /* product tiles */
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.16)}
+.pill.live{background:#fff;color:#16171b;font-size:11.5px;padding:3px 9px}
 .pill.soon{background:#F5B53F;color:#16171b;font-size:11.5px;padding:3px 9px}
 .prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:30px;min-height:330px}
 .prod h2{font-size:44px;letter-spacing:-.04em;margin-top:14px}

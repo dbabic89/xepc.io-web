@@ -23,7 +23,7 @@ svg.i{width:18px;height:18px;flex:none}
 /* Same amber coming-soon chip as .chip and the Maqo / xepc.io pages. */
 .soon em{display:inline-flex;align-items:center;font-style:normal;font-size:11.5px;font-weight:700;text-transform:none;letter-spacing:0;margin-left:8px;padding:3px 9px;border-radius:99px;background:#F5B53F;color:#16171b}
 /* Unreleased calls to action show only the chip, as Maqo rows do. */
-.hero .ctas .chip{align-self:center}
+.hero .ctas .chip{align-self:center;background:#fff}
 
 /* ---------- bento base ---------- */
 .page{max-width:1200px;margin:0 auto;padding-bottom:6px}

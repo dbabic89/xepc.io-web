@@ -38,6 +38,9 @@ Paste the token at the prompt. It is stored in Cloudflare only, never in this re
 
 ## Deploy
 
+A push to `main` that changes `maqo/` deploys automatically (Workers Builds, root directory `/maqo`).
+Manual fallback:
+
 ```sh
 cd maqo
 npx wrangler deploy

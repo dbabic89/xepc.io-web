@@ -41,6 +41,7 @@ h3{font-size:17px;letter-spacing:-.01em;font-weight:600}
 .hd{grid-column:span 6;display:flex;align-items:center;gap:12px;padding:12px 14px 12px 18px;overflow:visible}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
 .lg{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--acc);color:var(--accInk);font-weight:700;font-size:15px;flex:none}
+img.lg{display:block;background:none;border-radius:0}
 .hd .sp{flex:1}
 .hd nav{display:flex;gap:4px}
 .hd nav a{font-size:14px;padding:6px 12px;border-radius:99px;color:var(--mu)}

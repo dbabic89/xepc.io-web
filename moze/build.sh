@@ -19,11 +19,13 @@ for pass in "ttf svg webp png" "css js"; do
       new="${base}.${hash}.${ext}"
       mv "$f" "dist/assets/$new"
       # References: "/assets/x.ext" in HTML, url(x.ext) in CSS.
-      find dist -name '*.html' -exec sed -i '' "s|/assets/${base}\.${ext}\"|/assets/${new}\"|g" {} +
-      find dist/assets -name '*.css' -exec sed -i '' "s|url(${base}\.${ext})|url(${new})|g" {} +
+      # -i.bak works with both BSD (macOS) and GNU sed (Workers Builds).
+      find dist -name '*.html' -exec sed -i.bak "s|/assets/${base}\.${ext}\"|/assets/${new}\"|g" {} +
+      find dist/assets -name '*.css' -exec sed -i.bak "s|url(${base}\.${ext})|url(${new})|g" {} +
     done
   done
 done
+find dist -name '*.bak' -delete
 
 # Fail if any unhashed asset reference survived.
 if grep -REn '/assets/[a-z-]+\.(css|js|svg|ttf|webp|png)"|url\([a-z-]+\.(ttf|svg|webp)\)' dist; then
